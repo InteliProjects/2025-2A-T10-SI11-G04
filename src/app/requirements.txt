@@ -1,0 +1,38 @@
+# Dependências para API MLP Fraude
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+scikit-learn>=1.3.0
+pandas>=1.5.0
+numpy>=1.24.0
+joblib>=1.1.0
+
+# FraudBusters - Sistema de Detecção de Fraudes em ARTs
+# Dependências para o frontend Streamlit e API FastAPI
+
+# Core Framework
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Data Processing
+pandas>=1.5.0
+numpy>=1.24.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# File handling
+python-multipart>=0.0.6
+pyarrow>=13.0.0  # Para suporte a arquivos Parquet
+
+# Machine Learning (caso os modelos sejam carregados)
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Deep Learning (para modelos CNN)
+tensorflow>=2.13.0
+
+# Additional utilities
+pydantic>=2.4.0
+python-dateutil>=2.8.0
+

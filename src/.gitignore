@@ -1,0 +1,131 @@
+
+# ------------------------
+# SO / Editores
+# ------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+
+# ------------------------
+# Logs / Temporários
+# ------------------------
+logs/
+log/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.tmp/
+tmp/
+temp/
+.cache/
+*.pid
+
+# ------------------------
+# Dados (inclui Parquet)
+# ------------------------
+*.parquet
+*.orc
+*.avro
+*.feather
+*.arrow
+*.db
+*.sqlite*
+*.mdb
+*.sav
+*.dta
+*.sas7bdat
+*.rds
+*.csv
+*.tsv
+
+# Se quiser manter um exemplo de dados:
+# !data/examples/*.parquet
+
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.env
+.env.*
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ------------------------
+# Node / JS / TS / Frontend
+# ------------------------
+node_modules/
+bower_components/
+dist/
+build/
+out/
+.npm/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+.nyc_output/
+
+# ------------------------
+# .NET / C#
+# ------------------------
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+
+# ------------------------
+# Java / Kotlin
+# ------------------------
+target/
+.gradle/
+build/
+.classpath
+.project
+.settings/
+*.class
+
+# ------------------------
+# Go
+# ------------------------
+bin/
+*.test
+
+# ------------------------
+# Rust
+# ------------------------
+target/
+**/*.rs.bk
+
+# ------------------------
+# Terraform
+# ------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# ------------------------
+# Docker / Containers
+# ------------------------
+*.local
+.envrc
+docker-data/
+
+
+venv
